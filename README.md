@@ -1,26 +1,23 @@
-# 📈 Market Sentiment Analyzer
+# Market Sentiment Analyzer (News-Based)
 
-A Python tool for traders and analysts that combines real-time market data, technical indicators, and sentiment analysis to deliver powerful insights for stocks and cryptocurrencies.
+A Python tool that analyzes recent news sentiment for a given asset and outputs a recommended action (**BUY / SELL / HOLD**) based on the headlines.
 
----
-
-## 🚀 Features
-
-- ✅ Pulls live market data (via [yfinance])
-- 📊 Calculates key technical indicators:
-  - Moving Averages (SMA, EMA)
-  - Relative Strength Index (RSI)
-- 🧠 Analyzes sentiment from recent news headlines using NLP
-- 💬 Telegram bot integration for automated updates
-- 🛠️ CLI-ready and easily extendable
-
----
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork this repo, suggest improvements, or submit pull requests.
+This version focuses purely on **news sentiment**, without fetching historical market data or plotting charts.
 
 ---
 
-## 📜 License
+## Features
 
-MIT License. See [LICENSE](LICENSE) for more info.
+- Fetch recent news headlines for a given asset using Google News
+- Perform sentiment analysis on headlines using VADER
+- Output recommendation based on sentiment
+- Text-based output, suitable for CLI or further integration
+
+---
+
+## Requirements
+
+```text
+vaderSentiment
+requests
+beautifulsoup4
